@@ -1,0 +1,16 @@
+customtkinter
+numpy
+requests
+torch
+sentence-transformers
+pypdf
+python-docx
+pandas
+openpyxl
+python-pptx
+Pillow
+pytesseract
+tqdm
+transformers
+torchvision
+torchaudio
